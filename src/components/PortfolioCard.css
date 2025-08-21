@@ -1,0 +1,163 @@
+/* Full Screen Background with animated gradient */
+.portfolio-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(-45deg, #6a11cb, #2575fc, #ff00cc, #00f2fe);
+  background-size: 400% 400%;
+  animation: gradientBG 10s ease infinite;
+}
+
+@keyframes gradientBG {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* Glassmorphism Card */
+.card {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 20px;
+  padding: 30px;
+  width: 420px;
+  text-align: center;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(15px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+/* Profile with rotating neon ring */
+.profile-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  margin-bottom: 20px;
+  width: 180px;
+  height: 180px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.profile-ring {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  background: conic-gradient(#ff00ff, #00ffff, #ff9900, #ff00ff);
+  position: absolute;
+  top: 0;
+  left: 0;
+  animation: spin 6s linear infinite;
+  filter: blur(12px);
+}
+
+.profile-img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 5px solid #fff;
+  z-index: 2;
+  position: relative;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.profile-img:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 40px rgba(255, 0, 200, 0.8);
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Name with glow effect */
+.name {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #fff;
+  text-align: center;
+  margin: 10px 0;
+  text-shadow: 0 0 10px rgba(255, 255, 255, 0.7),
+               0 0 20px rgba(0, 255, 255, 0.5),
+               0 0 30px rgba(255, 0, 255, 0.5);
+}
+
+/* Bio */
+.bio {
+  font-size: 1rem;
+  color: #f1f1f1;
+  margin-bottom: 25px;
+  line-height: 1.4;
+}
+
+/* Skills */
+.skills-title {
+  margin: 15px 0;
+  font-size: 1.5rem;
+  color: #fff;
+  font-weight: bold;
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  justify-items: center;
+  margin-bottom: 20px;
+}
+
+.skills-grid svg {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  color: #fff;
+}
+
+.skills-grid svg:hover {
+  transform: scale(1.3);
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.7);
+  border-radius: 8px;
+}
+
+/* Links */
+.links {
+  margin-top: 20px;
+}
+
+.links a {
+  display: inline-block;
+  margin: 5px;
+  padding: 10px 18px;
+  border-radius: 8px;
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.links a:nth-child(1) {
+  background: #0077b5;
+} /* LinkedIn */
+
+.links a:nth-child(2) {
+  background: #333;
+} /* GitHub */
+
+.links a:nth-child(3) {
+  background: #28a745;
+} /* Resume */
+
+.links a:hover {
+  opacity: 0.85;
+}

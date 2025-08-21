@@ -1,12 +1,10 @@
 import './App.css';
-import GithubCardWithCustomHook from './components/GithubCardWithCustomHook';
+import PortfolioCard from './components/PortfolioCard';
 
 function App() {
- 
-
   return (
     <div className="App">
-      <GithubCardWithCustomHook/>
+      <PortfolioCard />
     </div>
   );
 }
