@@ -40,7 +40,7 @@ const PortfolioCard = () => {
           <FaPython size={35} color="#3776AB" />
           <FaLinux size={35} color="#FCC624" />
           <FaGitAlt size={35} color="#F1502F" />
-          <SiPrometheus size={35} color="#E6522C" /> {/* Added Prometheus */}
+          <SiPrometheus size={35} color="#E6522C" />
         </div>
 
         {/* Links Section */}
